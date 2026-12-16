@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="292" viewBox="0 0 1120 292">
+<defs>
+<radialGradient id="bg" cx="81%" cy="50%" r="63%"><stop stop-color="#542619"/><stop offset=".67" stop-color="#171416"/><stop offset="1" stop-color="#101115"/></radialGradient>
+<linearGradient id="metal" x2="1" y2="1"><stop stop-color="#ffbd89"/><stop offset=".47" stop-color="#ff6b33"/><stop offset="1" stop-color="#903315"/></linearGradient>
+<g id="pins" stroke="#f87b42" stroke-width="2" fill="none"><path d="M-55 68V143.5L-90.75 179.25V197.25"/><circle cx="-90.75" cy="197.25" r="3"/>
+<path d="M-44 68V135.8L-72.6 164.4V219.4"/><circle cx="-72.6" cy="219.4" r="3"/>
+<path d="M-33 68V128.1L-54.449999999999996 149.54999999999998V241.54999999999998"/><circle cx="-54.449999999999996" cy="241.54999999999998" r="3"/>
+<path d="M-22 68V120.4L-36.3 134.7V177.7"/><circle cx="-36.3" cy="177.7" r="3"/>
+<path d="M-11 68V112.7L-18.15 119.85V199.85"/><circle cx="-18.15" cy="199.85" r="3"/>
+<path d="M0 68V105L0 105V136"/><circle cx="0" cy="136" r="3"/>
+<path d="M11 68V112.7L18.15 119.85V187.85"/><circle cx="18.15" cy="187.85" r="3"/>
+<path d="M22 68V120.4L36.3 134.7V153.7"/><circle cx="36.3" cy="153.7" r="3"/>
+<path d="M33 68V128.1L54.449999999999996 149.54999999999998V205.54999999999998"/><circle cx="54.449999999999996" cy="205.54999999999998" r="3"/>
+<path d="M44 68V135.8L72.6 164.4V257.4"/><circle cx="72.6" cy="257.4" r="3"/>
+<path d="M55 68V143.5L90.75 179.25V223.25"/><circle cx="90.75" cy="223.25" r="3"/></g>
+<clipPath id="frame"><rect width="1120" height="292" rx="22"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="1120" height="292" fill="url(#bg)"/>
+<g transform="translate(901 146) rotate(-17)">
+<g opacity=".74"><use xlink:href="#pins" transform="rotate(0)"/><use xlink:href="#pins" transform="rotate(90)"/><use xlink:href="#pins" transform="rotate(180)"/><use xlink:href="#pins" transform="rotate(270)"/></g>
+<rect x="-82" y="-75" width="164" height="164" rx="20" fill="#181518" stroke="#a45332" stroke-width="4"/>
+<rect x="-82" y="-82" width="164" height="164" rx="20" fill="url(#metal)"/>
+<rect x="-74" y="-74" width="148" height="148" rx="14" fill="#161619"/>
+<rect x="-61" y="-61" width="122" height="122" rx="9" fill="none" stroke="#ab5934"/>
+<path d="M-24 -17L-43 0L-24 17M24 -17L43 0L24 17M9 -30L-9 30" fill="none" stroke="#ff975f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g font-family="Arial, sans-serif"><text x="56" y="78" font-size="19" font-weight="bold" letter-spacing="4" fill="#ff8b53">SOFTWARE ENGINEERING</text>
+<text x="52" y="161" font-size="64" letter-spacing="-2" font-weight="bold" fill="#fff9f5">Syed Mehmood Jan<tspan fill="#ff6a2e">.</tspan></text>
+<text x="56" y="222" font-size="28" fill="#d9cfc9">Full-stack web apps   ·   AI tools   ·   Interactive 3D</text></g></g></svg>
